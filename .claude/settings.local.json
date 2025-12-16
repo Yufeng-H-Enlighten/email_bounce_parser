@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"C:\\code\\email_bounce_parser\" log --oneline -10)",
+      "Bash(git -C \"C:\\code\\Microsoft.AiFraudResearch\" log --oneline -10)"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+[project]
+name = "email-bounce-parser"
+version = "0.1.0"
+description = "Parse email bounce messages using Azure AI Foundry to extract recipient email addresses"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "azure-identity>=1.25.1",
+    "openai>=2.7.2",
+    "pandas>=2.2.0",
+    "openpyxl>=3.1.5",
+    "python-dotenv>=1.0.0",
+]
