@@ -21,9 +21,9 @@ def main():
     load_dotenv()
 
     # Hardcoded file paths
-    input_file = 'c:\\Users\\Yufeng.Hou\\OneDrive - Enlighten Designs Ltd\\Documents\\Internal\\2025-12-16 CRM Contact Cleanup\\BouncedEmails\\BouncedEmails.xlsx'
+    input_file = 'c:\\Users\\Yufeng.Hou\\OneDrive - Enlighten Designs Ltd\\Documents\\Internal\\2025-12-16 CRM Contact Cleanup\\BouncedEmails\\BouncedEmails2.xlsx'
     bounce_column = 'Bounce Msg'
-    output_file = 'c:\\Users\\Yufeng.Hou\\OneDrive - Enlighten Designs Ltd\\Documents\\Internal\\2025-12-16 CRM Contact Cleanup\\BouncedEmails\\BouncedEmailsProcessed.xlsx'
+    output_file = 'c:\\Users\\Yufeng.Hou\\OneDrive - Enlighten Designs Ltd\\Documents\\Internal\\2025-12-16 CRM Contact Cleanup\\BouncedEmails\\BouncedEmailsProcessed2.xlsx'
     max_concurrent = 10
 
     # Validate input file exists

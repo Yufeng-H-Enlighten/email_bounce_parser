@@ -43,6 +43,26 @@ class EmailBounceParser:
             {
                 "recipient_email": "<extracted_email_address>"
             } 
+
+            Examples:
+            This is a delivery failure notification message indicating that
+            an email you addressed to email address :
+            -- hspeedy@mediaworks.co.nz
+            Returns in JSON format:
+            {
+                "recipient_email": "hspeedy@mediaworks.co.nz"
+            }
+
+            Another example:
+            Delivery has failed to these recipients or groups:
+
+            al.bush@dimensiondata.com (al.bush@dimensiondata.com) <mailto:al.bush@dimensiondata.com> 
+            The email address you entered couldn't be found. Please check the recipient's email address and try to resend the message. If the problem continues, please contact your email admin.
+            
+            Returns in JSON format:
+            {
+                "recipient_email": "al.bush@dimensiondata.com"
+            }
             
             """
         )
